@@ -1,7 +1,7 @@
 /* OK Dallas Furniture interactions */
 const CONTACT = {
-  whatsapp: "https://wa.me/2348103462839",
-  email: "mailto:ohuchechristian82@gmail.com"
+  whatsapp: "https://wa.me/2348136095042",
+  email: "mailto:chris@okdallasfurniture.com"
 };
 
 // Change this one value to adjust the typewriter speed (milliseconds per character).
